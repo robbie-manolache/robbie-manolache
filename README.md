@@ -1,20 +1,13 @@
 # Robbie Manolache
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robbie-manolache)  [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/slashie)
 
-
 ## About Me
 
-Hello! My name is Robbie and I have been working as a data scientist in various domains: economic policy, energy and agriculture. I also have a PhD in financial economics, where my passion for programming, modelling and data analytics began. 
+Hello! My name is Robbie and I have been working as a data scientist in various domains: financial markets, real estate, economic policy, energy and agriculture. I also have a PhD in financial economics, where my passion for programming, modeling and data analytics began. 
 
-In my spare time, I enjoy learning more about data science and participating in Kaggle competitions. A lot of the code I've written for my passion projects lives right here in my personal GitHub! 
+In my spare time, I enjoy learning more about data science, latest AI research and (though it's been a while!) participating in Kaggle competitions. A lot of the code I've written for my passion projects lives right here in my personal GitHub! 
 
-
-## Kaggle Competitions
-For me, Kaggle competitions have been more than just trying to find the winning model. I take as much joy (if not more) in developing automated, scalable workflows. After a few competitions, I moved away from a notebook-centric workflow to one that combined VS Code, the ease of writing custom Python packages and the Kaggle API, as shown below:
-
-![Kaggle-Workflow](img/Kaggle-Workflow.jpg)
-
-In the list of competitions below, the GitHub link takes you to the repo for the package I built for that particular competition:
+In the list of competitions below from my more active Kaggle days (2020-2021), the GitHub link takes you to the repo for the package I built for that particular competition:
 
 ### [Jane Street Market Prediction](https://www.kaggle.com/competitions/jane-street-market-prediction)
 > **28th (top 1%)** <br>
